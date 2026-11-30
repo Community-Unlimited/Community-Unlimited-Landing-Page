@@ -181,18 +181,25 @@ Two contrast decisions worth knowing, both forced by measurement:
 ## Files
 
 ```
-CLAUDE.md           repo conventions and accessibility floors
-index.html          the landing page
-qa.html             the /qa exploration build (standalone, noindex)
-new.html            the /new exploration build — louder, heavier motion
-content.json        all editable content (feeds index.html only)
-admin/index.html    the content editor
-assets/             photography (WebP) + mark.svg
-                    hero.webp = / · hero-wide.webp = /qa and /new
-                    team.webp = the "Our team" section on /qa and /new
-assets/brand/       logo lockups (PNG) for decks and print
-vercel.json         caching + security headers
-robots.txt          keeps /admin, /qa and /new out of search
+CLAUDE.md                   repo conventions and accessibility floors
+index.html                  the landing page
+qa.html                     the /qa exploration build (standalone, noindex)
+new.html                    the /new exploration build — louder, heavier motion
+kopinity/index.html         Kopinity initiative hub (/kopinity)
+kopinity/support/index.html QR 1: Support Kopinity (/kopinity/support)
+kopinity/about/index.html   QR 2: About Kopinity (/kopinity/about)
+kopinity/learn/index.html   QR 3: Learn @Kopinity (/kopinity/learn)
+kopinity/kopinity.css       shared Kopinity styles
+kopinity/kopinity.js        shared Kopinity hydration & interactions
+kopinity/qr/                static, never-expiring QR codes (PNG + SVG)
+content.json                all editable content (landing page + Kopinity)
+admin/index.html            the content editor
+assets/                     photography (WebP) + mark.svg
+                            hero.webp = / · hero-wide.webp = /qa and /new
+                            team.webp = "Our team" on /qa, /new & Brew Maverick on /kopinity
+assets/brand/               logo lockups (PNG) for decks and print
+vercel.json                 caching + security headers
+robots.txt                  keeps /admin, /qa and /new out of search
 ```
 
 ---

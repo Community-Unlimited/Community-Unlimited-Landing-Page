@@ -131,5 +131,119 @@
     "domain": "communityunlimited.sg",
     "social": "community.unltd",
     "hashtag": "#CommunityWithoutLimits"
+  },
+  "kopinity": {
+    "brand": {
+      "name": "KOPINITY 咖聚啡凡",
+      "tagline": "One Cup. Endless Connections.",
+      "supporter": "Supported by Boon Lay CCMC"
+    },
+    "contact": {
+      "whatsappNumber": "",
+      "whatsappMessage": "Hi KOPINITY, I'd like to find out more!",
+      "supportWhatsappMessage": "Hi KOPINITY, I'm interested in supporting Brew Forward!",
+      "learnWhatsappMessage": "Hi KOPINITY, I'd like to ask about the Brew Maverick workshop!",
+      "phoneNumber": "",
+      "phoneLabel": ""
+    },
+    "hub": {
+      "eyebrow": "KOPINITY 咖聚啡凡 · Boon Lay CCMC",
+      "headlineLine1": "One Cup.",
+      "headlineLine2": "Endless Connections.",
+      "subhead": "More than coffee. More than a cup.",
+      "intro": "A ground-up community initiative supported by Boon Lay CCMC, using coffee as a catalyst to build stronger, more connected neighbourhoods.",
+      "note": "Community coffee corners · Brew Camp · Neighbourhood outreach",
+      "image": "assets/ev-kopi.webp",
+      "imageAlt": "Neighbours sitting together and chatting over kopi in a bright community space",
+      "exploreEyebrow": "Explore Kopinity",
+      "exploreHeading": "Three ways to be part of the cup",
+      "exploreIntro": "Support a neighbour's cup, discover our story, or learn to brew something extraordinary.",
+      "facts": [
+        { "label": "Supported by", "value": "Boon Lay CCMC" },
+        { "label": "Coffee corners", "value": "Freely shared — Brew Forward" },
+        { "label": "Brew Maverick", "value": "3-hour workshop · Only $10" },
+        { "label": "Community", "value": "Part of Community Unlimited" }
+      ]
+    },
+    "support": {
+      "eyebrow": "KOPINITY 咖聚啡凡 · Support Kopinity",
+      "headline": "BREW FORWARD",
+      "tagline": "One Cup. A Ripple of Kindness.",
+      "lead1": "At KOPINITY, coffee is freely shared.",
+      "lead2": "Kindness is freely given.",
+      "lead3": "Be part of something greater.",
+      "tiers": [
+        {
+          "icon": "☕",
+          "title": "BREW BUDDY",
+          "body": "Support us with beans, supplies and everyday essentials."
+        },
+        {
+          "icon": "❤️",
+          "title": "BREW CHAMPION",
+          "body": "Sponsor community coffee experiences."
+        },
+        {
+          "icon": "🤝",
+          "title": "COMMUNITY CATALYST",
+          "body": "Enable training, equipment and neighbourhood outreach."
+        },
+        {
+          "icon": "🌟",
+          "title": "COMMUNITY PATRON",
+          "body": "Champion our long-term growth and sustainability."
+        }
+      ],
+      "closingLine1": "Nobody pays for their own cup at our community coffee corners.",
+      "closingLine2": "Your kindness helps make the next person's cup possible.",
+      "ctaHeading": "Interested in supporting us?",
+      "ctaSubhead": "Connect with us via WhatsApp.",
+      "ctaButton": "Connect via WhatsApp"
+    },
+    "about": {
+      "eyebrow": "KOPINITY 咖聚啡凡 · About Kopinity",
+      "headlineLine1": "MORE THAN COFFEE.",
+      "headlineLine2": "MORE THAN A CUP.",
+      "intro": "KOPINITY 咖聚啡凡 is a ground-up community initiative supported by Boon Lay CCMC, using coffee as a catalyst to build stronger, more connected neighbourhoods.",
+      "pillarsIntro": "Through our community coffee corners, Brew Camp and outreach activities, we seek to:",
+      "pillars": [
+        { "title": "CONNECT", "body": "Turn strangers into friends." },
+        { "title": "EMPOWER", "body": "Develop skills and discover hidden talents." },
+        { "title": "ACTIVATE", "body": "Inspire people to make a difference." },
+        { "title": "BELONG", "body": "Create welcoming spaces where everyone matters." }
+      ],
+      "image": "assets/ev-kopi.webp",
+      "imageAlt": "Neighbours gathering and smiling together at a community coffee corner",
+      "bandImage": "assets/band.webp",
+      "bandImageAlt": "Neighbours greeting each other warmly in their Boon Lay neighbourhood",
+      "bridgeLine1": "Coffee draws people in.",
+      "bridgeLine2": "Connections bring them back.",
+      "manifesto1": "Coffee is our medium.",
+      "manifesto2": "People are our purpose.",
+      "manifesto3": "Community is our destination."
+    },
+    "learn": {
+      "eyebrow": "KOPINITY 咖聚啡凡 · Learn @Kopinity",
+      "headline": "UNLEASH YOUR INNER BARISTA",
+      "subheadLine1": "Anyone can make coffee.",
+      "subheadLine2": "Can you make someone go WOW?",
+      "intro": "Discover the fascinating world of coffee, explore flavours and master the art of brewing.",
+      "image": "assets/team.webp",
+      "imageAlt": "A smiling community barista preparing freshly ground coffee beside an espresso machine",
+      "workshopTitle": "BREW MAVERICK",
+      "workshopSubtitle": "Your coffee discovery journey starts here.",
+      "highlights": [
+        { "text": "3-hour hands-on workshop" },
+        { "text": "No prior experience required" },
+        { "text": "Learn and brew together" },
+        { "text": "Aged 18 and above" },
+        { "text": "Many dates to choose from" }
+      ],
+      "price": "ONLY $10",
+      "reassurance": "Curiosity is all you need to get started.",
+      "ctaHeading": "Ready to brew something extraordinary?",
+      "ctaButton": "REGISTER NOW VIA onePA",
+      "onePaUrl": "https://www.onepa.gov.sg/"
+    }
   }
 }

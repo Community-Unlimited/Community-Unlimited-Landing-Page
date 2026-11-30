@@ -102,6 +102,8 @@ details.grp>summary span{font-size:.75rem;font-weight:600;letter-spacing:.1em;te
 .state{display:inline-flex;align-items:center;gap:.4rem;font-size:.8125rem;font-weight:600;
   padding:.25rem .6rem;border-radius:999px;background:var(--wash);color:var(--soft)}
 .state.ok{background:#E6F7EC;color:#12492B}
+.secdiv{margin:2rem 0 .85rem;padding-bottom:.45rem;border-bottom:2px solid var(--line);
+  font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze)}
 </style>
 </head>
 <body>
@@ -109,7 +111,8 @@ details.grp>summary span{font-size:.75rem;font-weight:600;letter-spacing:.1em;te
 <div class="bar">
   <img src="../assets/mark.svg" alt="">
   <h1>Content editor<small>Community Unlimited</small></h1>
-  <a class="btn btn--gd btn--sm" href="../index.html" target="_blank" rel="noopener">View site</a>
+  <a class="btn btn--gd btn--sm" href="/" target="_blank" rel="noopener">View site</a>
+  <a class="btn btn--gd btn--sm" href="/kopinity" target="_blank" rel="noopener">View Kopinity</a>
   <button class="btn btn--gd btn--sm" id="download">Download JSON</button>
   <button class="btn btn--go" id="publish">Publish to site</button>
 </div>
@@ -237,6 +240,98 @@ const SCHEMA = [
     { k:'domain', l:'Domain' },
     { k:'social', l:'Social handle' },
     { k:'hashtag', l:'Hashtag' }
+  ]},
+  { divider:'KOPINITY 咖聚啡凡 — Initiative & QR Code Pages (/kopinity)' },
+  { key:'kopinity.brand', label:'Kopinity — Brand signature', badge:'shared across all 4 pages', fields:[
+    { k:'name', l:'Brand name' },
+    { k:'tagline', l:'Tagline' },
+    { k:'supporter', l:'Supporter credit' }
+  ]},
+  { key:'kopinity.contact', label:'Kopinity — WhatsApp & phone', badge:'optional overrides', fields:[
+    { k:'whatsappNumber', l:'Dedicated Kopinity WhatsApp (optional)', hint:'Leave blank to use the main Contact details WhatsApp number' },
+    { k:'whatsappMessage', l:'General Kopinity WhatsApp message', t:'area' },
+    { k:'supportWhatsappMessage', l:'Support Kopinity WhatsApp message', t:'area' },
+    { k:'learnWhatsappMessage', l:'Learn @Kopinity WhatsApp message', t:'area' },
+    { k:'phoneNumber', l:'Dedicated phone link (optional)', hint:'Leave blank to use main phone number' },
+    { k:'phoneLabel', l:'Dedicated phone label (optional)', hint:'Leave blank to use main phone label' }
+  ]},
+  { key:'kopinity.hub', label:'Kopinity Hub (/kopinity)', badge:'overview page', fields:[
+    { k:'eyebrow', l:'Hero small label' },
+    { k:'headlineLine1', l:'Hero headline — line 1' },
+    { k:'headlineLine2', l:'Hero headline — line 2' },
+    { k:'subhead', l:'Hero subheading' },
+    { k:'intro', l:'Hero intro paragraph', t:'area' },
+    { k:'note', l:'Reassurance strip' },
+    { k:'image', l:'Hero photograph', t:'img' },
+    { k:'imageAlt', l:'Photo description', t:'area' },
+    { k:'exploreEyebrow', l:'3-page section small label' },
+    { k:'exploreHeading', l:'3-page section heading' },
+    { k:'exploreIntro', l:'3-page section intro', t:'area' }
+  ]},
+  { key:'kopinity.hub.facts', label:'Kopinity Hub — Quick facts', badge:'/kopinity', list:true, min:0, max:8,
+    itemLabel:'Fact', titleFrom:'label', fields:[
+    { k:'label', l:'Label' },
+    { k:'value', l:'Value' }
+  ]},
+  { key:'kopinity.support', label:'1. Support Kopinity (/kopinity/support)', badge:'QR code 1', fields:[
+    { k:'eyebrow', l:'Small label' },
+    { k:'headline', l:'Main heading' },
+    { k:'tagline', l:'Subheading / tagline' },
+    { k:'lead1', l:'Intro line 1' },
+    { k:'lead2', l:'Intro line 2' },
+    { k:'lead3', l:'Intro line 3' },
+    { k:'closingLine1', l:'Closing note — line 1', t:'area' },
+    { k:'closingLine2', l:'Closing note — line 2', t:'area' },
+    { k:'ctaHeading', l:'WhatsApp CTA heading' },
+    { k:'ctaSubhead', l:'WhatsApp CTA subheading' },
+    { k:'ctaButton', l:'WhatsApp button label' }
+  ]},
+  { key:'kopinity.support.tiers', label:'1. Support Kopinity — Tiers', badge:'QR code 1 cards', list:true, min:1, max:8,
+    itemLabel:'Tier', titleFrom:'title', fields:[
+    { k:'icon', l:'Emoji / icon', hint:'e.g. ☕ ❤️ 🤝 🌟' },
+    { k:'title', l:'Tier name' },
+    { k:'body', l:'Description', t:'area' }
+  ]},
+  { key:'kopinity.about', label:'2. About Kopinity (/kopinity/about)', badge:'QR code 2', fields:[
+    { k:'eyebrow', l:'Small label' },
+    { k:'headlineLine1', l:'Headline — line 1' },
+    { k:'headlineLine2', l:'Headline — line 2' },
+    { k:'intro', l:'Opening paragraph', t:'area' },
+    { k:'pillarsIntro', l:'Pillars lead-in sentence', t:'area' },
+    { k:'image', l:'Hero photograph', t:'img' },
+    { k:'imageAlt', l:'Hero photo description', t:'area' },
+    { k:'bandImage', l:'Manifesto background photograph', t:'img' },
+    { k:'bandImageAlt', l:'Manifesto photo description', t:'area' },
+    { k:'bridgeLine1', l:'Bridge line 1' },
+    { k:'bridgeLine2', l:'Bridge line 2' },
+    { k:'manifesto1', l:'Manifesto statement 1' },
+    { k:'manifesto2', l:'Manifesto statement 2' },
+    { k:'manifesto3', l:'Manifesto statement 3' }
+  ]},
+  { key:'kopinity.about.pillars', label:'2. About Kopinity — 4 Pillars', badge:'QR code 2 cards', list:true, min:1, max:8,
+    itemLabel:'Pillar', titleFrom:'title', fields:[
+    { k:'title', l:'Pillar name' },
+    { k:'body', l:'Description', t:'area' }
+  ]},
+  { key:'kopinity.learn', label:'3. Learn @Kopinity (/kopinity/learn)', badge:'QR code 3', fields:[
+    { k:'eyebrow', l:'Small label' },
+    { k:'headline', l:'Main heading' },
+    { k:'subheadLine1', l:'Hook — line 1' },
+    { k:'subheadLine2', l:'Hook — line 2' },
+    { k:'intro', l:'Intro paragraph', t:'area' },
+    { k:'image', l:'Workshop photograph', t:'img' },
+    { k:'imageAlt', l:'Photo description', t:'area' },
+    { k:'workshopTitle', l:'Workshop name' },
+    { k:'workshopSubtitle', l:'Workshop subtitle' },
+    { k:'price', l:'Price callout', hint:'e.g. ONLY $10' },
+    { k:'reassurance', l:'Reassurance line' },
+    { k:'ctaHeading', l:'Registration heading' },
+    { k:'ctaButton', l:'Registration button text' },
+    { k:'onePaUrl', l:'onePA registration URL', hint:'Paste the exact onePA course link here when ready' }
+  ]},
+  { key:'kopinity.learn.highlights', label:'3. Learn @Kopinity — Workshop highlights', badge:'QR code 3 bullets', list:true, min:1, max:10,
+    itemLabel:'Point', titleFrom:'text', fields:[
+    { k:'text', l:'Bullet point' }
   ]}
 ];
 
@@ -307,13 +402,15 @@ function listHTML(g){
 }
 
 function render(){
-  form.innerHTML = SCHEMA.map((g,gi)=>`
-    <details class="grp"${gi===0?' open':''}>
+  form.innerHTML = SCHEMA.map((g,gi)=>{
+    if(g.divider) return `<h2 class="secdiv">${esc(g.divider)}</h2>`;
+    return `<details class="grp"${gi===0?' open':''}>
       <summary>${esc(g.label)}${g.badge?`<span>${esc(g.badge)}</span>`:''}</summary>
       <div class="grp__body">
         ${g.list ? listHTML(g) : g.fields.map(f=>fieldHTML(f, `${g.key}.${f.k}`, get(data,`${g.key}.${f.k}`))).join('')}
       </div>
-    </details>`).join('');
+    </details>`;
+  }).join('');
 }
 
 /* ---------- editing ---------- */
