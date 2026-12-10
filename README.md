@@ -189,6 +189,7 @@ kopinity/index.html         Kopinity initiative hub (/kopinity)
 kopinity/support/index.html QR 1: Support Kopinity (/kopinity/support)
 kopinity/about/index.html   QR 2: About Kopinity (/kopinity/about)
 kopinity/learn/index.html   QR 3: Learn @Kopinity (/kopinity/learn)
+kopinity/trainer/index.html Meet the Trainer — Moses Wong (/kopinity/trainer)
 kopinity/kopinity.css       shared Kopinity styles
 kopinity/kopinity.js        shared Kopinity hydration & interactions
 kopinity/qr/                static, never-expiring QR codes (PNG + SVG)
@@ -197,6 +198,7 @@ admin/index.html            the content editor
 assets/                     photography (WebP) + mark.svg
                             hero.webp = / · hero-wide.webp = /qa and /new
                             team.webp = "Our team" on /qa, /new & Brew Maverick on /kopinity
+                            trainer-moses.webp = Moses Wong portrait on /kopinity/trainer
 assets/brand/               logo lockups (PNG) for decks and print
 vercel.json                 caching + security headers
 robots.txt                  keeps /admin, /qa and /new out of search

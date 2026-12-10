@@ -156,13 +156,14 @@
       "image": "assets/ev-kopi.webp",
       "imageAlt": "Neighbours sitting together and chatting over kopi in a bright community space",
       "exploreEyebrow": "Explore Kopinity",
-      "exploreHeading": "Three ways to be part of the cup",
-      "exploreIntro": "Support a neighbour's cup, discover our story, or learn to brew something extraordinary.",
+      "exploreHeading": "Four ways to explore Kopinity",
+      "exploreIntro": "Support a neighbour's cup, discover our story, learn to brew something extraordinary, and meet our trainer.",
       "facts": [
         { "label": "Supported by", "value": "Boon Lay CCMC" },
-        { "label": "Coffee corners", "value": "Freely shared — Brew Forward" },
+        { "label": "Buy cups (coupons)", "value": "1 Cup $5 · 50 Cups $250" },
+        { "label": "Sponsors", "value": "Satellite & Whole Project via PA" },
         { "label": "Brew Maverick", "value": "3-hour workshop · Only $10" },
-        { "label": "Community", "value": "Part of Community Unlimited" }
+        { "label": "Trainer", "value": "Moses Wong (SCA Practitioner)" }
       ]
     },
     "support": {
@@ -172,6 +173,49 @@
       "lead1": "At KOPINITY, coffee is freely shared.",
       "lead2": "Kindness is freely given.",
       "lead3": "Be part of something greater.",
+      "heroCardNote": "Supporters buy cups using coupons as currency ($5 for 1 cup, $250 for 50 cups), or contact PA to sponsor a Satellite or the Whole Project.",
+      "meansEyebrow": "Means of support",
+      "meansHeading": "Three ways to support KOPINITY",
+      "meansIntro": "Support neighbours one cup at a time with coffee coupons, sponsor a satellite coffee corner, or partner with PA to champion the whole project.",
+      "cupRates": [
+        { "qty": "1 Cup", "price": "$5" },
+        { "qty": "50 Cups", "price": "$250" }
+      ],
+      "buyCups": {
+        "tag": "01 · Coupons as Currency",
+        "title": "Buy Cups",
+        "body": "Purchase coffee cups so neighbours can enjoy coffee freely at our community corners. Coupons are used as currency at KOPINITY.",
+        "ctaLabel": "Buy cups via WhatsApp →",
+        "whatsappMessage": "Hi KOPINITY, I'd like to support by buying coffee cups (coupons)!"
+      },
+      "satellite": {
+        "tag": "02 · Sponsorship",
+        "title": "Sponsor a Satellite",
+        "badge": "Contact PA for Sponsors",
+        "body": "Sponsor a satellite KOPINITY coffee corner to bring freshly brewed coffee and warm neighbourhood connections into another community space.",
+        "ctaLabel": "Enquire via PA / WhatsApp →",
+        "whatsappMessage": "Hi KOPINITY, I'm interested in sponsoring a Satellite coffee corner and would like to connect with PA!"
+      },
+      "wholeProject": {
+        "tag": "03 · Full Sponsorship",
+        "title": "Sponsor the Whole Project",
+        "badge": "Contact PA for Sponsors",
+        "body": "Champion the entire KOPINITY initiative — enabling training, equipment, neighbourhood outreach, and long-term sustainability.",
+        "ctaLabel": "Contact PA about Full Sponsorship →",
+        "whatsappMessage": "Hi KOPINITY, I'm interested in sponsoring the Whole Project and would like to connect with PA!"
+      },
+      "couponsNote": {
+        "eyebrow": "How Coupons Work",
+        "title": "Coupons are used as currency",
+        "body": "No cash is exchanged for a cup at our community coffee corners. Supporters buy coffee coupons ($5 for 1 cup, or $250 for 50 cups) which act as KOPINITY's currency — keeping every cup freely shared for neighbours."
+      },
+      "sponsorsNote": {
+        "eyebrow": "For Sponsors",
+        "title": "Contact PA for sponsorships",
+        "body": "For Satellite or Whole Project sponsorships, please contact PA (People's Association / Boon Lay CCMC). You can also message our team on WhatsApp and we will connect you directly with PA.",
+        "ctaLabel": "Connect with PA via WhatsApp →",
+        "whatsappMessage": "Hi KOPINITY, please connect me with PA regarding sponsorship!"
+      },
       "tiers": [
         {
           "icon": "☕",
@@ -197,7 +241,7 @@
       "closingLine1": "Nobody pays for their own cup at our community coffee corners.",
       "closingLine2": "Your kindness helps make the next person's cup possible.",
       "ctaHeading": "Interested in supporting us?",
-      "ctaSubhead": "Connect with us via WhatsApp.",
+      "ctaSubhead": "Buy coffee coupons via WhatsApp, or contact PA for Satellite and Whole Project sponsorships.",
       "ctaButton": "Connect via WhatsApp"
     },
     "about": {
@@ -244,6 +288,32 @@
       "ctaHeading": "Ready to brew something extraordinary?",
       "ctaButton": "REGISTER NOW VIA onePA",
       "onePaUrl": "https://www.onepa.gov.sg/"
+    },
+    "trainer": {
+      "eyebrow": "KOPINITY 咖聚啡凡 · Meet the Trainer",
+      "name": "Moses Wong",
+      "role": "Educator, Community Builder & Coffee Practitioner",
+      "heroIntro": "Combining the science of coffee, the art of brewing and the joy of discovery — inspiring everyday people to build community, one cup at a time.",
+      "note": "Specialty Coffee Association (SCA) · Undergoing AST Certification",
+      "image": "assets/trainer-moses.webp",
+      "imageAlt": "Moses Wong, KOPINITY coffee trainer, smiling warmly in a tan barista apron",
+      "storyEyebrow": "Meet the Trainer",
+      "storyHeading": "About the Trainer",
+      "bio1": "Moses Wong is an educator, community builder and passionate coffee practitioner with Specialty Coffee Association (SCA) having passed Brewing and Barista Skills at the Professional level and Sensory Skills at the Intermediate level. Moses is currently undergoing certification as an AST (Accredited SCA Trainer).",
+      "bio2": "Combining the science of coffee, the art of brewing and the joy of discovery, he believes that coffee is more than a beverage — it is a powerful catalyst for human connection.",
+      "bio3": "Through KOPINITY, he hopes to inspire everyday people to brew exceptionally, serve generously and build community, one cup at a time.",
+      "motto": "One cup, Endless Connections",
+      "mottoAuthor": "Moses Wong · KOPINITY 咖聚啡凡",
+      "credentialsBadge": "SCA Credentials",
+      "credentialsHeading": "Specialty Coffee Association",
+      "credentials": [
+        { "title": "Brewing", "level": "Professional Level (SCA)" },
+        { "title": "Barista Skills", "level": "Professional Level (SCA)" },
+        { "title": "Sensory Skills", "level": "Intermediate Level (SCA)" },
+        { "title": "Accredited SCA Trainer (AST)", "level": "Currently undergoing certification" }
+      ],
+      "ctaHeading": "Ready to brew something extraordinary?",
+      "ctaBody": "Experience the science of coffee and the joy of discovery in our 3-hour hands-on Brew Maverick workshop — no prior experience required, only $10."
     }
   }
 }

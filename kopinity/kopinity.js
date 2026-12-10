@@ -14,11 +14,18 @@
       b.setAttribute('aria-label', !o ? 'Hide menu' : 'Show menu');
     });
     n.addEventListener('click', function(e){
-      if(e.target.tagName === 'A' && window.matchMedia('(max-width:960px)').matches){
+      if(e.target.tagName === 'A' && window.matchMedia('(max-width:1120px)').matches){
         n.setAttribute('data-open', 'false');
         b.setAttribute('aria-expanded', 'false');
       }
     });
+  }
+
+  var kbar = document.querySelector('.kbar__in');
+  var activeTab = kbar && kbar.querySelector('.kbar__tab[aria-current="page"]');
+  if(kbar && activeTab && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var targetLeft = activeTab.offsetLeft - (kbar.clientWidth / 2) + (activeTab.clientWidth / 2);
+    if(targetLeft > 0) kbar.scrollLeft = targetLeft;
   }
 
   function reveal(){
@@ -106,7 +113,9 @@
       host.textContent = '';
       rows.forEach(function(row, i){
         var node = tpl.content.firstElementChild.cloneNode(true);
-        node.querySelectorAll('[data-i]').forEach(function(el){
+        var targets = [].slice.call(node.querySelectorAll('[data-i]'));
+        if(node.hasAttribute('data-i')) targets.unshift(node);
+        targets.forEach(function(el){
           var key = el.getAttribute('data-i');
           if(key === '_n'){ el.textContent = String(i + 1); return; }
           if(key === '_n02'){ el.textContent = (i < 9 ? '0' : '') + String(i + 1); return; }
@@ -125,6 +134,12 @@
           if(!waNum) return;
           var tierTitle = row[el.getAttribute('data-i-wa-tier')] || 'KOPINITY';
           var href = waUrl(waNum, 'Hi KOPINITY, I would like to support as a ' + tierTitle + '!');
+          if(href) el.setAttribute('href', href);
+        });
+        node.querySelectorAll('[data-i-wa-msg]').forEach(function(el){
+          if(!waNum) return;
+          var msg = row[el.getAttribute('data-i-wa-msg')] || defaultWaMsg;
+          var href = waUrl(waNum, msg);
           if(href) el.setAttribute('href', href);
         });
         host.appendChild(node);

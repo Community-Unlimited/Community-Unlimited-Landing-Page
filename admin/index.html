@@ -242,7 +242,7 @@ const SCHEMA = [
     { k:'hashtag', l:'Hashtag' }
   ]},
   { divider:'KOPINITY 咖聚啡凡 — Initiative & QR Code Pages (/kopinity)' },
-  { key:'kopinity.brand', label:'Kopinity — Brand signature', badge:'shared across all 4 pages', fields:[
+  { key:'kopinity.brand', label:'Kopinity — Brand signature', badge:'shared across all 5 pages', fields:[
     { k:'name', l:'Brand name' },
     { k:'tagline', l:'Tagline' },
     { k:'supporter', l:'Supporter credit' }
@@ -264,9 +264,9 @@ const SCHEMA = [
     { k:'note', l:'Reassurance strip' },
     { k:'image', l:'Hero photograph', t:'img' },
     { k:'imageAlt', l:'Photo description', t:'area' },
-    { k:'exploreEyebrow', l:'3-page section small label' },
-    { k:'exploreHeading', l:'3-page section heading' },
-    { k:'exploreIntro', l:'3-page section intro', t:'area' }
+    { k:'exploreEyebrow', l:'Subpages section small label' },
+    { k:'exploreHeading', l:'Subpages section heading' },
+    { k:'exploreIntro', l:'Subpages section intro', t:'area' }
   ]},
   { key:'kopinity.hub.facts', label:'Kopinity Hub — Quick facts', badge:'/kopinity', list:true, min:0, max:8,
     itemLabel:'Fact', titleFrom:'label', fields:[
@@ -280,11 +280,55 @@ const SCHEMA = [
     { k:'lead1', l:'Intro line 1' },
     { k:'lead2', l:'Intro line 2' },
     { k:'lead3', l:'Intro line 3' },
+    { k:'heroCardNote', l:'Hero card summary note', t:'area' },
+    { k:'meansEyebrow', l:'Means of support — small label' },
+    { k:'meansHeading', l:'Means of support — heading' },
+    { k:'meansIntro', l:'Means of support — intro', t:'area' },
     { k:'closingLine1', l:'Closing note — line 1', t:'area' },
     { k:'closingLine2', l:'Closing note — line 2', t:'area' },
     { k:'ctaHeading', l:'WhatsApp CTA heading' },
     { k:'ctaSubhead', l:'WhatsApp CTA subheading' },
     { k:'ctaButton', l:'WhatsApp button label' }
+  ]},
+  { key:'kopinity.support.cupRates', label:'1. Support Kopinity — Cup Coupon Rates', badge:'1 Cup $5 · 50 Cups $250', list:true, min:1, max:6,
+    itemLabel:'Rate', titleFrom:'qty', fields:[
+    { k:'qty', l:'Quantity', hint:'e.g. 1 Cup, 50 Cups' },
+    { k:'price', l:'Price', hint:'e.g. $5, $250' }
+  ]},
+  { key:'kopinity.support.buyCups', label:'1. Support Kopinity — Buy Cups card', badge:'coupons as currency', fields:[
+    { k:'tag', l:'Tag' },
+    { k:'title', l:'Title' },
+    { k:'body', l:'Description', t:'area' },
+    { k:'ctaLabel', l:'Action link text' },
+    { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
+  ]},
+  { key:'kopinity.support.satellite', label:'1. Support Kopinity — Sponsor a Satellite card', badge:'contact PA', fields:[
+    { k:'tag', l:'Tag' },
+    { k:'title', l:'Title' },
+    { k:'badge', l:'Badge text' },
+    { k:'body', l:'Description', t:'area' },
+    { k:'ctaLabel', l:'Action link text' },
+    { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
+  ]},
+  { key:'kopinity.support.wholeProject', label:'1. Support Kopinity — Whole Project card', badge:'contact PA', fields:[
+    { k:'tag', l:'Tag' },
+    { k:'title', l:'Title' },
+    { k:'badge', l:'Badge text' },
+    { k:'body', l:'Description', t:'area' },
+    { k:'ctaLabel', l:'Action link text' },
+    { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
+  ]},
+  { key:'kopinity.support.couponsNote', label:'1. Support Kopinity — Coupons as Currency note', fields:[
+    { k:'eyebrow', l:'Small label' },
+    { k:'title', l:'Heading' },
+    { k:'body', l:'Description', t:'area' }
+  ]},
+  { key:'kopinity.support.sponsorsNote', label:'1. Support Kopinity — Contact PA for Sponsors note', fields:[
+    { k:'eyebrow', l:'Small label' },
+    { k:'title', l:'Heading' },
+    { k:'body', l:'Description', t:'area' },
+    { k:'ctaLabel', l:'Action link text' },
+    { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
   ]},
   { key:'kopinity.support.tiers', label:'1. Support Kopinity — Tiers', badge:'QR code 1 cards', list:true, min:1, max:8,
     itemLabel:'Tier', titleFrom:'title', fields:[
@@ -332,6 +376,31 @@ const SCHEMA = [
   { key:'kopinity.learn.highlights', label:'3. Learn @Kopinity — Workshop highlights', badge:'QR code 3 bullets', list:true, min:1, max:10,
     itemLabel:'Point', titleFrom:'text', fields:[
     { k:'text', l:'Bullet point' }
+  ]},
+  { key:'kopinity.trainer', label:'4. Meet the Trainer (/kopinity/trainer)', badge:'Moses Wong', fields:[
+    { k:'eyebrow', l:'Hero small label' },
+    { k:'name', l:'Trainer name' },
+    { k:'role', l:'Role / subtitle' },
+    { k:'heroIntro', l:'Hero summary', t:'area' },
+    { k:'note', l:'Hero qualification note' },
+    { k:'image', l:'Trainer portrait', t:'img' },
+    { k:'imageAlt', l:'Photo description', t:'area' },
+    { k:'storyEyebrow', l:'Bio small label' },
+    { k:'storyHeading', l:'Bio heading' },
+    { k:'bio1', l:'Biography — paragraph 1', t:'area' },
+    { k:'bio2', l:'Biography — paragraph 2', t:'area' },
+    { k:'bio3', l:'Biography — paragraph 3', t:'area' },
+    { k:'motto', l:'Closing motto / quote' },
+    { k:'mottoAuthor', l:'Motto attribution' },
+    { k:'credentialsBadge', l:'Credentials badge' },
+    { k:'credentialsHeading', l:'Credentials heading' },
+    { k:'ctaHeading', l:'Bottom CTA heading' },
+    { k:'ctaBody', l:'Bottom CTA paragraph', t:'area' }
+  ]},
+  { key:'kopinity.trainer.credentials', label:'4. Meet the Trainer — SCA Credentials', badge:'/kopinity/trainer', list:true, min:1, max:10,
+    itemLabel:'Credential', titleFrom:'title', fields:[
+    { k:'title', l:'Qualification' },
+    { k:'level', l:'Level / status' }
   ]}
 ];
 
