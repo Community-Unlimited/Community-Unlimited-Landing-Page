@@ -160,8 +160,7 @@
       "exploreIntro": "Support a neighbour's cup, discover our story, learn to brew something extraordinary, and meet our trainer.",
       "facts": [
         { "label": "Supported by", "value": "Boon Lay CCMC" },
-        { "label": "Buy cups (coupons)", "value": "1 Cup $5 · 50 Cups $250" },
-        { "label": "Sponsors", "value": "Satellite & Whole Project via PA" },
+        { "label": "Support Kopinity", "value": "Coming soon" },
         { "label": "Brew Maverick", "value": "3-hour workshop · Only $10" },
         { "label": "Trainer", "value": "Moses Wong (SCA Practitioner)" }
       ]

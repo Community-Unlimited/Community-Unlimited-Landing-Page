@@ -138,6 +138,9 @@ template{display:none}
              radial-gradient(circle at 10% 90%,rgba(234,92,42,.16) 0%,transparent 45%)}
 .khero__in{position:relative;z-index:1;display:grid;gap:clamp(2rem,4vw,3.5rem);align-items:center}
 @media (min-width:900px){.khero__in--split{grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr)}}
+.khero__badge{display:inline-flex;align-items:center;padding:.4rem .95rem;border-radius:999px;margin-bottom:1.15rem;
+  background:rgba(60,191,184,.2);border:1px solid rgba(191,237,234,.35);color:#BFEDEA;
+  font-size:.875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .khero__tag{font-size:clamp(1.3rem,2.5vw,1.7rem);font-weight:600;color:#BFEDEA;margin-top:.85rem;letter-spacing:-.015em}
 .khero__lines{margin-top:1.5rem;display:grid;gap:.35rem;font-size:1.1875rem;color:#E6F7F5;max-width:44ch}
 .khero__cta{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.85rem}
