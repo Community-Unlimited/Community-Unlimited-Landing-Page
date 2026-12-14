@@ -242,7 +242,7 @@ const SCHEMA = [
     { k:'hashtag', l:'Hashtag' }
   ]},
   { divider:'KOPINITY 咖聚啡凡 — Initiative & QR Code Pages (/kopinity)' },
-  { key:'kopinity.brand', label:'Kopinity — Brand signature', badge:'shared across all 5 pages', fields:[
+  { key:'kopinity.brand', label:'Kopinity — Brand signature', badge:'shared across all Kopinity pages', fields:[
     { k:'name', l:'Brand name' },
     { k:'tagline', l:'Tagline' },
     { k:'supporter', l:'Supporter credit' }
@@ -273,7 +273,49 @@ const SCHEMA = [
     { k:'label', l:'Label' },
     { k:'value', l:'Value' }
   ]},
-  { key:'kopinity.support', label:'1. Support Kopinity (/kopinity/support)', badge:'QR code 1', fields:[
+  { key:'kopinity.about', label:'1. About Kopinity (/kopinity/about)', badge:'overview #1', fields:[
+    { k:'eyebrow', l:'Small label' },
+    { k:'headlineLine1', l:'Headline — line 1' },
+    { k:'headlineLine2', l:'Headline — line 2' },
+    { k:'intro', l:'Opening paragraph', t:'area' },
+    { k:'pillarsIntro', l:'Pillars lead-in sentence', t:'area' },
+    { k:'image', l:'Hero photograph', t:'img' },
+    { k:'imageAlt', l:'Hero photo description', t:'area' },
+    { k:'bandImage', l:'Manifesto background photograph', t:'img' },
+    { k:'bandImageAlt', l:'Manifesto photo description', t:'area' },
+    { k:'bridgeLine1', l:'Bridge line 1' },
+    { k:'bridgeLine2', l:'Bridge line 2' },
+    { k:'manifesto1', l:'Manifesto statement 1' },
+    { k:'manifesto2', l:'Manifesto statement 2' },
+    { k:'manifesto3', l:'Manifesto statement 3' }
+  ]},
+  { key:'kopinity.about.pillars', label:'1. About Kopinity — 4 Pillars', badge:'/kopinity/about', list:true, min:1, max:8,
+    itemLabel:'Pillar', titleFrom:'title', fields:[
+    { k:'title', l:'Pillar name' },
+    { k:'body', l:'Description', t:'area' }
+  ]},
+  { key:'kopinity.learn', label:'2. Learn @Kopinity (/kopinity/learn)', badge:'overview #2', fields:[
+    { k:'eyebrow', l:'Small label' },
+    { k:'headline', l:'Main heading' },
+    { k:'subheadLine1', l:'Hook — line 1' },
+    { k:'subheadLine2', l:'Hook — line 2' },
+    { k:'intro', l:'Intro paragraph', t:'area' },
+    { k:'image', l:'Workshop photograph', t:'img' },
+    { k:'imageAlt', l:'Photo description', t:'area' },
+    { k:'workshopTitle', l:'Workshop name' },
+    { k:'workshopSubtitle', l:'Workshop subtitle' },
+    { k:'registerBadge', l:'Registration card badge', hint:'e.g. Register via onePA' },
+    { k:'registerNote', l:'Registration card note', t:'area' },
+    { k:'reassurance', l:'Reassurance line' },
+    { k:'ctaHeading', l:'Registration heading' },
+    { k:'ctaButton', l:'Registration button text' },
+    { k:'onePaUrl', l:'onePA registration URL', hint:'Link to KOPINITY listings on onePA' }
+  ]},
+  { key:'kopinity.learn.highlights', label:'2. Learn @Kopinity — Workshop highlights', badge:'/kopinity/learn', list:true, min:1, max:10,
+    itemLabel:'Point', titleFrom:'text', fields:[
+    { k:'text', l:'Bullet point' }
+  ]},
+  { key:'kopinity.support', label:'3. Support Kopinity (/kopinity/support)', badge:'overview #3', fields:[
     { k:'eyebrow', l:'Small label' },
     { k:'headline', l:'Main heading' },
     { k:'tagline', l:'Subheading / tagline' },
@@ -290,27 +332,19 @@ const SCHEMA = [
     { k:'ctaSubhead', l:'WhatsApp CTA subheading' },
     { k:'ctaButton', l:'WhatsApp button label' }
   ]},
-  { key:'kopinity.support.cupRates', label:'1. Support Kopinity — Cup Coupon Rates', badge:'1 Cup $5 · 50 Cups $250', list:true, min:1, max:6,
+  { key:'kopinity.support.cupRates', label:'3. Support Kopinity — Cup Coupon Rates', badge:'1 Cup $5 · 50 Cups $250', list:true, min:1, max:6,
     itemLabel:'Rate', titleFrom:'qty', fields:[
     { k:'qty', l:'Quantity', hint:'e.g. 1 Cup, 50 Cups' },
     { k:'price', l:'Price', hint:'e.g. $5, $250' }
   ]},
-  { key:'kopinity.support.buyCups', label:'1. Support Kopinity — Buy Cups card', badge:'coupons as currency', fields:[
+  { key:'kopinity.support.buyCups', label:'3. Support Kopinity — Buy Cups card', badge:'coupons as currency', fields:[
     { k:'tag', l:'Tag' },
     { k:'title', l:'Title' },
     { k:'body', l:'Description', t:'area' },
     { k:'ctaLabel', l:'Action link text' },
     { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
   ]},
-  { key:'kopinity.support.satellite', label:'1. Support Kopinity — Sponsor a Satellite card', badge:'contact PA', fields:[
-    { k:'tag', l:'Tag' },
-    { k:'title', l:'Title' },
-    { k:'badge', l:'Badge text' },
-    { k:'body', l:'Description', t:'area' },
-    { k:'ctaLabel', l:'Action link text' },
-    { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
-  ]},
-  { key:'kopinity.support.wholeProject', label:'1. Support Kopinity — Whole Project card', badge:'contact PA', fields:[
+  { key:'kopinity.support.satellite', label:'3. Support Kopinity — Sponsor a Satellite card', badge:'contact PA', fields:[
     { k:'tag', l:'Tag' },
     { k:'title', l:'Title' },
     { k:'badge', l:'Badge text' },
@@ -318,64 +352,31 @@ const SCHEMA = [
     { k:'ctaLabel', l:'Action link text' },
     { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
   ]},
-  { key:'kopinity.support.couponsNote', label:'1. Support Kopinity — Coupons as Currency note', fields:[
+  { key:'kopinity.support.wholeProject', label:'3. Support Kopinity — Whole Project card', badge:'contact PA', fields:[
+    { k:'tag', l:'Tag' },
+    { k:'title', l:'Title' },
+    { k:'badge', l:'Badge text' },
+    { k:'body', l:'Description', t:'area' },
+    { k:'ctaLabel', l:'Action link text' },
+    { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
+  ]},
+  { key:'kopinity.support.couponsNote', label:'3. Support Kopinity — Coupons as Currency note', fields:[
     { k:'eyebrow', l:'Small label' },
     { k:'title', l:'Heading' },
     { k:'body', l:'Description', t:'area' }
   ]},
-  { key:'kopinity.support.sponsorsNote', label:'1. Support Kopinity — Contact PA for Sponsors note', fields:[
+  { key:'kopinity.support.sponsorsNote', label:'3. Support Kopinity — Contact PA for Sponsors note', fields:[
     { k:'eyebrow', l:'Small label' },
     { k:'title', l:'Heading' },
     { k:'body', l:'Description', t:'area' },
     { k:'ctaLabel', l:'Action link text' },
     { k:'whatsappMessage', l:'WhatsApp pre-filled message', t:'area' }
   ]},
-  { key:'kopinity.support.tiers', label:'1. Support Kopinity — Tiers', badge:'QR code 1 cards', list:true, min:1, max:8,
+  { key:'kopinity.support.tiers', label:'3. Support Kopinity — Tiers', badge:'/kopinity/support', list:true, min:1, max:8,
     itemLabel:'Tier', titleFrom:'title', fields:[
     { k:'icon', l:'Emoji / icon', hint:'e.g. ☕ ❤️ 🤝 🌟' },
     { k:'title', l:'Tier name' },
     { k:'body', l:'Description', t:'area' }
-  ]},
-  { key:'kopinity.about', label:'2. About Kopinity (/kopinity/about)', badge:'QR code 2', fields:[
-    { k:'eyebrow', l:'Small label' },
-    { k:'headlineLine1', l:'Headline — line 1' },
-    { k:'headlineLine2', l:'Headline — line 2' },
-    { k:'intro', l:'Opening paragraph', t:'area' },
-    { k:'pillarsIntro', l:'Pillars lead-in sentence', t:'area' },
-    { k:'image', l:'Hero photograph', t:'img' },
-    { k:'imageAlt', l:'Hero photo description', t:'area' },
-    { k:'bandImage', l:'Manifesto background photograph', t:'img' },
-    { k:'bandImageAlt', l:'Manifesto photo description', t:'area' },
-    { k:'bridgeLine1', l:'Bridge line 1' },
-    { k:'bridgeLine2', l:'Bridge line 2' },
-    { k:'manifesto1', l:'Manifesto statement 1' },
-    { k:'manifesto2', l:'Manifesto statement 2' },
-    { k:'manifesto3', l:'Manifesto statement 3' }
-  ]},
-  { key:'kopinity.about.pillars', label:'2. About Kopinity — 4 Pillars', badge:'QR code 2 cards', list:true, min:1, max:8,
-    itemLabel:'Pillar', titleFrom:'title', fields:[
-    { k:'title', l:'Pillar name' },
-    { k:'body', l:'Description', t:'area' }
-  ]},
-  { key:'kopinity.learn', label:'3. Learn @Kopinity (/kopinity/learn)', badge:'QR code 3', fields:[
-    { k:'eyebrow', l:'Small label' },
-    { k:'headline', l:'Main heading' },
-    { k:'subheadLine1', l:'Hook — line 1' },
-    { k:'subheadLine2', l:'Hook — line 2' },
-    { k:'intro', l:'Intro paragraph', t:'area' },
-    { k:'image', l:'Workshop photograph', t:'img' },
-    { k:'imageAlt', l:'Photo description', t:'area' },
-    { k:'workshopTitle', l:'Workshop name' },
-    { k:'workshopSubtitle', l:'Workshop subtitle' },
-    { k:'price', l:'Price callout', hint:'e.g. ONLY $10' },
-    { k:'reassurance', l:'Reassurance line' },
-    { k:'ctaHeading', l:'Registration heading' },
-    { k:'ctaButton', l:'Registration button text' },
-    { k:'onePaUrl', l:'onePA registration URL', hint:'Paste the exact onePA course link here when ready' }
-  ]},
-  { key:'kopinity.learn.highlights', label:'3. Learn @Kopinity — Workshop highlights', badge:'QR code 3 bullets', list:true, min:1, max:10,
-    itemLabel:'Point', titleFrom:'text', fields:[
-    { k:'text', l:'Bullet point' }
   ]},
   { key:'kopinity.trainer', label:'4. Meet the Trainer (/kopinity/trainer)', badge:'Moses Wong', fields:[
     { k:'eyebrow', l:'Hero small label' },
@@ -401,6 +402,30 @@ const SCHEMA = [
     itemLabel:'Credential', titleFrom:'title', fields:[
     { k:'title', l:'Qualification' },
     { k:'level', l:'Level / status' }
+  ]},
+  { key:'kopinity.cb2', label:'CB2 Training (/kopinity/cb2)', badge:'training schedule', fields:[
+    { k:'eyebrow', l:'Hero small label' },
+    { k:'badge', l:'Hero badge' },
+    { k:'headline', l:'Main heading' },
+    { k:'tagline', l:'Subheading' },
+    { k:'intro', l:'Intro paragraph', t:'area' },
+    { k:'nextLabel', l:'Hero card label' },
+    { k:'nextDate', l:'Hero card next date' },
+    { k:'nextTimes', l:'Hero card session timings' },
+    { k:'nextNote', l:'Hero card note', t:'area' },
+    { k:'datesEyebrow', l:'Dates section small label' },
+    { k:'datesHeading', l:'Dates section heading' },
+    { k:'datesIntro', l:'Dates section intro', t:'area' }
+  ]},
+  { key:'kopinity.cb2.dates', label:'CB2 Training — Scheduled Dates', badge:'/kopinity/cb2', list:true, min:1, max:16,
+    itemLabel:'Date', titleFrom:'date', fields:[
+    { k:'date', l:'Date', hint:'e.g. 3 Jan 2027' },
+    { k:'day', l:'Day of week', hint:'e.g. Sunday' },
+    { k:'session1Label', l:'Session 1 label', hint:'e.g. Morning Session' },
+    { k:'session1Time', l:'Session 1 time', hint:'e.g. 9:00 AM – 12:00 PM' },
+    { k:'session2Label', l:'Session 2 label (optional)', hint:'Leave blank if only one session' },
+    { k:'session2Time', l:'Session 2 time (optional)', hint:'e.g. 2:00 PM – 5:00 PM' },
+    { k:'status', l:'Status note', hint:'e.g. Save the date · Sign-up details coming soon' }
   ]}
 ];
 

@@ -157,11 +157,11 @@
       "imageAlt": "Neighbours sitting together and chatting over kopi in a bright community space",
       "exploreEyebrow": "Explore Kopinity",
       "exploreHeading": "Four ways to explore Kopinity",
-      "exploreIntro": "Support a neighbour's cup, discover our story, learn to brew something extraordinary, and meet our trainer.",
+      "exploreIntro": "Discover our story, learn to brew something extraordinary, support a neighbour's cup, and meet our trainer.",
       "facts": [
         { "label": "Supported by", "value": "Boon Lay CCMC" },
+        { "label": "Brew Maverick", "value": "3-hour hands-on workshop · Register via onePA" },
         { "label": "Support Kopinity", "value": "Coming soon" },
-        { "label": "Brew Maverick", "value": "3-hour workshop · Only $10" },
         { "label": "Trainer", "value": "Moses Wong (SCA Practitioner)" }
       ]
     },
@@ -282,11 +282,12 @@
         { "text": "Aged 18 and above" },
         { "text": "Many dates to choose from" }
       ],
-      "price": "ONLY $10",
+      "registerBadge": "Register via onePA",
+      "registerNote": "View upcoming sessions and sign up directly on the onePA website.",
       "reassurance": "Curiosity is all you need to get started.",
       "ctaHeading": "Ready to brew something extraordinary?",
       "ctaButton": "REGISTER NOW VIA onePA",
-      "onePaUrl": "https://www.onepa.gov.sg/"
+      "onePaUrl": "https://www.onepa.gov.sg/events/search?events=KOPINITY&category=&sort=rel_prod"
     },
     "trainer": {
       "eyebrow": "KOPINITY 咖聚啡凡 · Meet the Trainer",
@@ -312,7 +313,32 @@
         { "title": "Accredited SCA Trainer (AST)", "level": "Currently undergoing certification" }
       ],
       "ctaHeading": "Ready to brew something extraordinary?",
-      "ctaBody": "Experience the science of coffee and the joy of discovery in our 3-hour hands-on Brew Maverick workshop — no prior experience required, only $10."
+      "ctaBody": "Experience the science of coffee and the joy of discovery in our 3-hour hands-on Brew Maverick workshop — no prior experience required."
+    },
+    "cb2": {
+      "eyebrow": "KOPINITY 咖聚啡凡 · CB2 Training",
+      "badge": "Upcoming Dates",
+      "headline": "CB2 Training",
+      "tagline": "Upcoming training dates and session timings.",
+      "intro": "Mark your calendar for our upcoming CB2 Training sessions with KOPINITY 咖聚啡凡. Sign-up details will be shared closer to the training date.",
+      "nextLabel": "Next Scheduled Date",
+      "nextDate": "Sunday, 3 Jan 2027",
+      "nextTimes": "9:00 AM – 12:00 PM & 2:00 PM – 5:00 PM",
+      "nextNote": "Registration is not open yet — save the date first.",
+      "datesEyebrow": "CB2 Dates",
+      "datesHeading": "Scheduled CB2 Training Dates",
+      "datesIntro": "Two 3-hour sessions are scheduled on the date below. Registration details will follow once sign-ups open.",
+      "dates": [
+        {
+          "date": "3 Jan 2027",
+          "day": "Sunday",
+          "session1Label": "Morning Session",
+          "session1Time": "9:00 AM – 12:00 PM",
+          "session2Label": "Afternoon Session",
+          "session2Time": "2:00 PM – 5:00 PM",
+          "status": "Save the date · Sign-up details coming soon"
+        }
+      ]
     }
   }
 }

@@ -14,7 +14,7 @@
       b.setAttribute('aria-label', !o ? 'Hide menu' : 'Show menu');
     });
     n.addEventListener('click', function(e){
-      if(e.target.tagName === 'A' && window.matchMedia('(max-width:1120px)').matches){
+      if(e.target.tagName === 'A' && window.matchMedia('(max-width:860px)').matches){
         n.setAttribute('data-open', 'false');
         b.setAttribute('aria-expanded', 'false');
       }
@@ -141,6 +141,10 @@
           var msg = row[el.getAttribute('data-i-wa-msg')] || defaultWaMsg;
           var href = waUrl(waNum, msg);
           if(href) el.setAttribute('href', href);
+        });
+        node.querySelectorAll('[data-i-if]').forEach(function(el){
+          var k = el.getAttribute('data-i-if');
+          if(!row[k] || !String(row[k]).trim()) el.remove();
         });
         host.appendChild(node);
       });

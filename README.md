@@ -186,10 +186,11 @@ index.html                  the landing page
 qa.html                     the /qa exploration build (standalone, noindex)
 new.html                    the /new exploration build — louder, heavier motion
 kopinity/index.html         Kopinity initiative hub (/kopinity)
-kopinity/support/index.html QR 1: Support Kopinity (/kopinity/support)
-kopinity/about/index.html   QR 2: About Kopinity (/kopinity/about)
-kopinity/learn/index.html   QR 3: Learn @Kopinity (/kopinity/learn)
-kopinity/trainer/index.html Meet the Trainer — Moses Wong (/kopinity/trainer)
+kopinity/about/index.html   1. About Kopinity (/kopinity/about)
+kopinity/learn/index.html   2. Learn @Kopinity (/kopinity/learn)
+kopinity/support/index.html 3. Support Kopinity (/kopinity/support)
+kopinity/trainer/index.html 4. Meet the Trainer — Moses Wong (/kopinity/trainer)
+kopinity/cb2/index.html     CB2 Training dates (/kopinity/cb2)
 kopinity/kopinity.css       shared Kopinity styles
 kopinity/kopinity.js        shared Kopinity hydration & interactions
 kopinity/qr/                static, never-expiring QR codes (PNG + SVG)

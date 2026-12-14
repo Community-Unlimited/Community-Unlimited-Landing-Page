@@ -42,11 +42,11 @@ template{display:none}
 .skip:focus{top:0}
 
 /* ---- Brand lockups ---- */
-.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;flex:none}
 .logo img{width:auto;height:44px;flex:none}
-.logo b{font-size:.9375rem;font-weight:700;line-height:1.08;letter-spacing:.09em;text-transform:uppercase}
+.logo b{font-size:.9375rem;font-weight:700;line-height:1.08;letter-spacing:.09em;text-transform:uppercase;white-space:nowrap}
 .logo--d b{color:#fff}
-.logo__sub{display:block;font-size:.75rem;font-weight:600;letter-spacing:.08em;color:var(--bronze);text-transform:none;margin-top:.1rem}
+.logo__sub{display:block;font-size:.75rem;font-weight:600;letter-spacing:.08em;color:var(--bronze);text-transform:none;margin-top:.1rem;white-space:nowrap}
 .logo--d .logo__sub{color:var(--teal)}
 
 /* ---- Buttons (20px semibold keeps white-on-orange WCAG AA compliant) ---- */
@@ -72,36 +72,36 @@ template{display:none}
 
 /* ---- Site Header ---- */
 .hdr{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.hdr__in{display:flex;align-items:center;gap:1.1rem;min-height:82px}
+.hdr__in{display:flex;align-items:center;gap:.85rem;min-height:82px}
 .hdr .logo{margin-right:auto}
-.nav{display:flex;align-items:center;gap:.2rem}
-.nav a{text-decoration:none;font-size:1.0625rem;font-weight:500;padding:.6rem .75rem;border-radius:10px;white-space:nowrap;
+.hdr__back{display:inline-flex;align-items:center;gap:.4rem;min-height:48px;padding:0 .9rem;border-radius:10px;
+  font-size:.96875rem;font-weight:600;color:var(--ink-soft);text-decoration:none;white-space:nowrap;
   transition:background-color .16s var(--ease),color .16s var(--ease)}
-.nav a:hover{background:var(--wash)}
-.nav a[aria-current="page"]{background:var(--wash);color:var(--emerald);font-weight:700}
+.hdr__back:hover{background:var(--wash);color:var(--emerald)}
+.nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+  background:#fff;border-bottom:1px solid var(--line);padding:.5rem var(--gut) 1.25rem;display:none}
+.nav[data-open="true"]{display:flex}
+.nav a{text-decoration:none;font-size:1.1875rem;font-weight:500;padding:1rem .25rem;border-bottom:1px solid var(--wash);
+  transition:color .16s var(--ease)}
+.nav a:hover{color:var(--emerald)}
+.nav a[aria-current="page"]{color:var(--bronze);font-weight:700}
 .nav__home{color:var(--ink-soft)}
 .burger{display:none;align-items:center;justify-content:center;width:52px;height:52px;border:2px solid var(--line);border-radius:12px;background:none;cursor:pointer}
 .burger i{display:block;width:22px;height:2px;background:var(--emerald);position:relative}
 .burger i::before,.burger i::after{content:"";position:absolute;left:0;width:22px;height:2px;background:var(--emerald)}
 .burger i::before{top:-7px}.burger i::after{top:7px}
-@media (max-width:1120px){
-  .nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
-    background:#fff;border-bottom:1px solid var(--line);padding:.5rem var(--gut) 1.25rem;display:none}
-  .nav[data-open="true"]{display:flex}
-  .nav a{padding:1rem .25rem;border-bottom:1px solid var(--wash);border-radius:0;font-size:1.1875rem}
-  .nav a[aria-current="page"]{background:none;color:var(--bronze)}
+@media (max-width:860px){
   .burger{display:flex}
-  .hdr__in>.btn{display:none}
+  .hdr__in>.btn,.hdr__back{display:none}
 }
 
-/* ---- Kopinity Sub-Nav Strip (instant 1-tap switching on mobile QR scans) ---- */
+/* ---- Kopinity Sub-Nav Strip (single navigation row on desktop & 1-tap switching on mobile) ---- */
 .kbar{background:var(--cream);border-bottom:1px solid var(--cream-line)}
-.kbar__in{display:flex;align-items:center;gap:.5rem;overflow-x:auto;padding-block:.6rem;scrollbar-width:none}
+.kbar__in{display:flex;align-items:center;gap:.35rem;overflow-x:auto;padding-block:.6rem;scrollbar-width:none}
 .kbar__in::-webkit-scrollbar{display:none}
-.kbar__brand{font-size:.875rem;font-weight:700;letter-spacing:.08em;color:var(--bronze);white-space:nowrap;
-  text-decoration:none;padding-right:.75rem;margin-right:.25rem;border-right:1px solid var(--cream-line)}
-.kbar__tab{display:inline-flex;align-items:center;min-height:48px;padding:.45rem 1rem;border-radius:999px;
-  font-size:.9375rem;font-weight:600;text-decoration:none;white-space:nowrap;color:var(--ink-soft);
+.kbar__brand{display:none}
+.kbar__tab{display:inline-flex;align-items:center;min-height:48px;padding:.45rem .8rem;border-radius:999px;
+  font-size:.9375rem;font-weight:600;text-decoration:none;white-space:nowrap;color:var(--ink-soft);flex:none;
   border:1.5px solid transparent;transition:background-color .16s var(--ease),color .16s var(--ease),border-color .16s var(--ease)}
 .kbar__tab:hover{background:#fff;color:var(--emerald);border-color:var(--cream-line)}
 .kbar__tab[aria-current="page"]{background:var(--emerald);color:#fff;border-color:var(--emerald)}
@@ -148,6 +148,8 @@ template{display:none}
   padding:clamp(1.5rem,3vw,2.25rem)}
 .khero__card p{color:#E4F7F5;font-size:1.125rem;line-height:1.6}
 .khero__card strong{display:block;color:var(--teal);font-size:.8125rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:.75rem}
+.khero__card .khero__date{font-size:clamp(1.5rem,2.8vw,1.95rem);line-height:1.18;font-weight:700;letter-spacing:-.02em;color:#fff;margin-bottom:.45rem}
+.khero__card .khero__times{font-size:1.125rem;line-height:1.5;font-weight:600;color:#BFEDEA;margin-bottom:.85rem}
 
 /* ---- Sections ---- */
 .sec{padding-block:clamp(3.5rem,7vw,6.25rem)}
@@ -308,11 +310,43 @@ template{display:none}
   display:flex;flex-direction:column;gap:1.15rem;box-shadow:0 24px 52px -28px rgba(3,36,32,.55)}
 .priceBox__badge{display:inline-flex;align-self:flex-start;padding:.35rem .85rem;border-radius:999px;
   background:rgba(60,191,184,.2);color:#BFEDEA;font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.priceBox__title{font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.18;font-weight:700;letter-spacing:-.02em;color:#fff}
 .priceBox__amt{font-size:clamp(2.5rem,5vw,3.4rem);line-height:1;font-weight:700;letter-spacing:-.03em;color:#fff}
 .priceBox__note{font-size:1.125rem;line-height:1.5;color:#BFEDEA}
 .priceBox__hr{border:0;border-top:1px solid rgba(191,237,234,.25);margin:.25rem 0}
 .priceBox__cta{display:flex;flex-direction:column;gap:.75rem}
 .priceBox__cta .btn{width:100%}
+
+/* CB2 Training callout strip on Learn page */
+.cb2Strip{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem 1.75rem;background:var(--wash);
+  border:1.5px solid var(--line);border-left:6px solid var(--emerald);border-radius:var(--r);
+  padding:clamp(1.35rem,3vw,1.9rem);margin-top:clamp(1.5rem,3vw,2rem)}
+.cb2Strip__txt{flex:1;min-width:240px}
+.cb2Strip__eyebrow{font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);margin-bottom:.3rem}
+.cb2Strip__txt h3{font-size:1.35rem;line-height:1.25;font-weight:700;color:var(--emerald);margin-bottom:.35rem}
+.cb2Strip__txt p{font-size:1.0625rem;line-height:1.55;color:var(--ink-soft)}
+.cb2Strip__date{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.25rem .5rem;margin-top:.75rem;padding:.45rem .9rem;border-radius:12px;
+  background:#fff;border:1px solid var(--line);font-size:.9375rem;font-weight:700;color:var(--emerald)}
+
+/* CB2 Training Dates schedule cards */
+.dateList{display:grid;gap:clamp(1.25rem,2.5vw,1.75rem)}
+.dateCard{display:grid;grid-template-columns:1fr;background:#fff;border:1.5px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:0 16px 40px -28px rgba(5,53,49,.26)}
+@media (min-width:760px){.dateCard{grid-template-columns:minmax(220px,270px) minmax(0,1fr)}}
+.dateCard__cal{background:var(--emerald);color:#fff;padding:clamp(1.5rem,3vw,2.1rem);
+  display:flex;flex-direction:column;justify-content:center;gap:.35rem}
+.dateCard__day{font-size:.875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.dateCard__date{font-size:clamp(1.85rem,3.4vw,2.35rem);line-height:1.1;font-weight:700;letter-spacing:-.025em;color:#fff}
+.dateCard__body{padding:clamp(1.5rem,3vw,2.15rem);display:flex;flex-direction:column;gap:1.1rem}
+.dateCard__eyebrow{font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze)}
+.slotGrid{display:grid;gap:.9rem;grid-template-columns:1fr}
+@media (min-width:560px){.slotGrid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
+.slot{background:var(--cream);border:1.5px solid var(--cream-line);border-radius:14px;padding:1rem 1.2rem;
+  display:flex;flex-direction:column;gap:.25rem}
+.slot__lbl{font-size:.8125rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze)}
+.slot__time{font-size:1.25rem;line-height:1.3;font-weight:700;letter-spacing:-.01em;color:var(--emerald)}
+.dateCard__status{display:inline-flex;align-self:flex-start;align-items:center;padding:.45rem .95rem;border-radius:999px;
+  background:var(--wash);border:1px solid var(--line);font-size:.9375rem;font-weight:600;color:var(--emerald)}
 
 /* Split spotlight on /kopinity hub */
 .split{display:grid;gap:clamp(2rem,4vw,3.5rem);grid-template-columns:1fr;align-items:center}

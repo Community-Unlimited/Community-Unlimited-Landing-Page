@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KOPINITY 咖聚啡凡 — One Cup. Endless Connections. | Community Unlimited</title>
-<meta name="description" content="KOPINITY 咖聚啡凡 is a ground-up community initiative supported by Boon Lay CCMC, using coffee as a catalyst to build stronger, more connected neighbourhoods. Explore Support Kopinity, About Kopinity, Learn @Kopinity, and Meet the Trainer.">
+<meta name="description" content="KOPINITY 咖聚啡凡 is a ground-up community initiative supported by Boon Lay CCMC, using coffee as a catalyst to build stronger, more connected neighbourhoods. Explore About Kopinity, Learn @Kopinity, Support Kopinity, and Meet the Trainer.">
 <meta name="theme-color" content="#053531">
 <meta property="og:title" content="KOPINITY 咖聚啡凡 — One Cup. Endless Connections.">
 <meta property="og:description" content="More than coffee. More than a cup. Supported by Boon Lay CCMC.">
@@ -27,13 +27,15 @@
     </a>
     <nav class="nav" id="nav" aria-label="Kopinity navigation">
       <a href="/kopinity" aria-current="page">Overview</a>
-      <a href="/kopinity/support">Support</a>
       <a href="/kopinity/about">About</a>
       <a href="/kopinity/learn">Learn</a>
+      <a href="/kopinity/support">Support</a>
       <a href="/kopinity/trainer">Trainer</a>
-      <a class="nav__home" href="/">Main site</a>
+      <a href="/kopinity/cb2">CB2 Training</a>
+      <a class="nav__home" href="/">← Back to Community Unlimited</a>
     </nav>
-    <a class="btn btn--go btn--sm" href="/kopinity/support">Support Kopinity</a>
+    <a class="hdr__back" href="/">← Back to Community Unlimited</a>
+    <a class="btn btn--go btn--sm" href="/kopinity/learn">Learn @Kopinity</a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Show menu"><i></i></button>
   </div>
 </header>
@@ -42,10 +44,11 @@
   <div class="shell kbar__in">
     <a class="kbar__brand" href="/kopinity" data-cu="kopinity.brand.name">KOPINITY 咖聚啡凡</a>
     <a class="kbar__tab" href="/kopinity" aria-current="page">Overview</a>
-    <a class="kbar__tab" href="/kopinity/support">1. Support Kopinity</a>
-    <a class="kbar__tab" href="/kopinity/about">2. About Kopinity</a>
-    <a class="kbar__tab" href="/kopinity/learn">3. Learn @Kopinity</a>
+    <a class="kbar__tab" href="/kopinity/about">1. About Kopinity</a>
+    <a class="kbar__tab" href="/kopinity/learn">2. Learn @Kopinity</a>
+    <a class="kbar__tab" href="/kopinity/support">3. Support Kopinity</a>
     <a class="kbar__tab" href="/kopinity/trainer">4. Meet the Trainer</a>
+    <a class="kbar__tab" href="/kopinity/cb2">CB2 Training</a>
   </div>
 </nav>
 
@@ -63,7 +66,7 @@
         <p class="hero__sub" data-cu="kopinity.hub.subhead">More than coffee. More than a cup.</p>
         <p class="hero__desc" data-cu="kopinity.hub.intro">A ground-up community initiative supported by Boon Lay CCMC, using coffee as a catalyst to build stronger, more connected neighbourhoods.</p>
         <div class="hero__cta">
-          <a class="btn btn--go" href="/kopinity/support">Support Kopinity</a>
+          <a class="btn btn--go" href="/kopinity/about">About Kopinity</a>
           <a class="btn btn--gd" href="/kopinity/learn">Learn @Kopinity</a>
         </div>
         <p class="hero__note" data-cu="kopinity.hub.note">Community coffee corners · Brew Camp · Neighbourhood outreach</p>
@@ -76,28 +79,11 @@
       <div class="sec__head">
         <p class="eyebrow" data-cu="kopinity.hub.exploreEyebrow">Explore Kopinity</p>
         <h2 class="h2" id="explore-h" data-cu="kopinity.hub.exploreHeading">Four ways to explore Kopinity</h2>
-        <p class="lead muted" data-cu="kopinity.hub.exploreIntro">Support a neighbour's cup, discover our story, learn to brew something extraordinary, and meet our trainer.</p>
+        <p class="lead muted" data-cu="kopinity.hub.exploreIntro">Discover our story, learn to brew something extraordinary, support a neighbour's cup, and meet our trainer.</p>
       </div>
       <div class="grid2">
-        <a class="portal portal--support rise" href="/kopinity/support">
-          <span class="portal__tag">01 · COMING SOON</span>
-          <h3>Support Kopinity</h3>
-          <p class="portal__sub">Details Coming Soon</p>
-          <p class="portal__body">Ways to support KOPINITY 咖聚啡凡 are on the way. Check back soon for full details.</p>
-          <span class="portal__link">Open Support Kopinity <span aria-hidden="true">→</span></span>
-        </a>
-        <template id="hub-support-portal-pending">
-        <a class="portal portal--support rise" href="/kopinity/support">
-          <span class="portal__tag">01 · <span data-cu="kopinity.support.headline">BREW FORWARD</span></span>
-          <h3>Support Kopinity</h3>
-          <p class="portal__sub" data-cu="kopinity.support.tagline">One Cup. A Ripple of Kindness.</p>
-          <p class="portal__body">Support by buying cups ($5 for 1 cup, $250 for 50 cups) with coupons used as currency, or contact PA to sponsor a Satellite or the Whole Project.</p>
-          <span class="portal__link">Open Support Kopinity <span aria-hidden="true">→</span></span>
-        </a>
-        </template>
-
         <a class="portal portal--about rise" href="/kopinity/about">
-          <span class="portal__tag">02 · OUR STORY</span>
+          <span class="portal__tag">01 · OUR STORY</span>
           <h3>About Kopinity</h3>
           <p class="portal__sub">More Than Coffee. More Than a Cup.</p>
           <p class="portal__body">Discover how our ground-up initiative supported by Boon Lay CCMC brings neighbours together to Connect, Empower, Activate and Belong.</p>
@@ -105,12 +91,29 @@
         </a>
 
         <a class="portal portal--learn rise" href="/kopinity/learn">
-          <span class="portal__tag">03 · <span data-cu="kopinity.learn.workshopTitle">BREW MAVERICK</span></span>
+          <span class="portal__tag">02 · <span data-cu="kopinity.learn.workshopTitle">BREW MAVERICK</span></span>
           <h3>Learn @Kopinity</h3>
           <p class="portal__sub" data-cu="kopinity.learn.headline">Unleash Your Inner Barista</p>
-          <p class="portal__body">Join our 3-hour hands-on Brew Maverick coffee workshop for <strong data-cu="kopinity.learn.price">ONLY $10</strong>. No prior experience required — aged 18 and above.</p>
+          <p class="portal__body">Join our 3-hour hands-on Brew Maverick coffee workshop. No prior experience required — aged 18 and above. Sign up on onePA.</p>
           <span class="portal__link">Open Learn @Kopinity <span aria-hidden="true">→</span></span>
         </a>
+
+        <a class="portal portal--support rise" href="/kopinity/support">
+          <span class="portal__tag">03 · COMING SOON</span>
+          <h3>Support Kopinity</h3>
+          <p class="portal__sub">Details Coming Soon</p>
+          <p class="portal__body">Ways to support KOPINITY 咖聚啡凡 are on the way. Check back soon for full details.</p>
+          <span class="portal__link">Open Support Kopinity <span aria-hidden="true">→</span></span>
+        </a>
+        <template id="hub-support-portal-pending">
+        <a class="portal portal--support rise" href="/kopinity/support">
+          <span class="portal__tag">03 · <span data-cu="kopinity.support.headline">BREW FORWARD</span></span>
+          <h3>Support Kopinity</h3>
+          <p class="portal__sub" data-cu="kopinity.support.tagline">One Cup. A Ripple of Kindness.</p>
+          <p class="portal__body">Support by buying cups ($5 for 1 cup, $250 for 50 cups) with coupons used as currency, or contact PA to sponsor a Satellite or the Whole Project.</p>
+          <span class="portal__link">Open Support Kopinity <span aria-hidden="true">→</span></span>
+        </a>
+        </template>
 
         <a class="portal portal--trainer rise" href="/kopinity/trainer">
           <span class="portal__tag">04 · ABOUT THE TRAINER</span>
@@ -158,6 +161,30 @@
     </div>
   </figure>
 
+  <section class="sec" id="learn-spotlight" aria-labelledby="learn-h">
+    <div class="shell split">
+      <figure class="split__ph rise">
+        <img data-cu-src="kopinity.learn.image" data-cu-alt="kopinity.learn.imageAlt" src="/assets/team.webp"
+             alt="A smiling community barista preparing freshly ground coffee beside an espresso machine" loading="lazy">
+      </figure>
+      <div class="rise">
+        <p class="eyebrow">Learn @Kopinity · <span data-cu="kopinity.learn.headline">UNLEASH YOUR INNER BARISTA</span></p>
+        <h2 class="h2" id="learn-h" data-cu="kopinity.learn.workshopTitle">BREW MAVERICK</h2>
+        <p class="lead" style="margin-top:.85rem;font-weight:600;color:var(--emerald)"><span data-cu="kopinity.learn.subheadLine1">Anyone can make coffee.</span> <span data-cu="kopinity.learn.subheadLine2">Can you make someone go WOW?</span></p>
+        <p class="muted" style="margin-top:.75rem" data-cu="kopinity.learn.intro">Discover the fascinating world of coffee, explore flavours and master the art of brewing.</p>
+        <div class="pills">
+          <span class="pill">3-hour hands-on</span>
+          <span class="pill">No prior experience</span>
+          <span class="pill">Aged 18 &amp; above</span>
+        </div>
+        <div class="hero__cta">
+          <a class="btn btn--go" data-cu-href="kopinity.learn.onePaUrl" href="https://www.onepa.gov.sg/events/search?events=KOPINITY&amp;category=&amp;sort=rel_prod" target="_blank" rel="noopener noreferrer" data-cu="kopinity.learn.ctaButton">REGISTER NOW VIA onePA</a>
+          <a class="btn btn--g" href="/kopinity/learn">Full workshop details →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- PENDING WRITTEN CONFIRMATION: Unwrap #hub-brew-forward-pending to restore the Support Kopinity section on the hub. -->
   <template id="hub-brew-forward-pending">
   <section class="sec sec--cream" id="brew-forward" aria-labelledby="bf-h">
@@ -203,31 +230,6 @@
   </section>
   </template>
 
-  <section class="sec" id="learn-spotlight" aria-labelledby="learn-h">
-    <div class="shell split">
-      <figure class="split__ph rise">
-        <img data-cu-src="kopinity.learn.image" data-cu-alt="kopinity.learn.imageAlt" src="/assets/team.webp"
-             alt="A smiling community barista preparing freshly ground coffee beside an espresso machine" loading="lazy">
-      </figure>
-      <div class="rise">
-        <p class="eyebrow">Learn @Kopinity · <span data-cu="kopinity.learn.headline">UNLEASH YOUR INNER BARISTA</span></p>
-        <h2 class="h2" id="learn-h" data-cu="kopinity.learn.workshopTitle">BREW MAVERICK</h2>
-        <p class="lead" style="margin-top:.85rem;font-weight:600;color:var(--emerald)"><span data-cu="kopinity.learn.subheadLine1">Anyone can make coffee.</span> <span data-cu="kopinity.learn.subheadLine2">Can you make someone go WOW?</span></p>
-        <p class="muted" style="margin-top:.75rem" data-cu="kopinity.learn.intro">Discover the fascinating world of coffee, explore flavours and master the art of brewing.</p>
-        <div class="pills">
-          <span class="pill">3-hour hands-on</span>
-          <span class="pill">No prior experience</span>
-          <span class="pill">Aged 18 &amp; above</span>
-          <span class="pill" data-cu="kopinity.learn.price">ONLY $10</span>
-        </div>
-        <div class="hero__cta">
-          <a class="btn btn--go" data-cu-href="kopinity.learn.onePaUrl" href="https://www.onepa.gov.sg/" target="_blank" rel="noopener noreferrer" data-cu="kopinity.learn.ctaButton">REGISTER NOW VIA onePA</a>
-          <a class="btn btn--g" href="/kopinity/learn">Full workshop details →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="join onDark" id="connect" aria-labelledby="connect-h">
     <div class="shell join__g">
       <div>
@@ -244,8 +246,8 @@
       </div>
       <dl class="facts" data-cu-list="kopinity.hub.facts">
         <div><dt>Supported by</dt><dd>Boon Lay CCMC</dd></div>
+        <div><dt>Brew Maverick</dt><dd>3-hour hands-on workshop · Register via onePA</dd></div>
         <div><dt>Support Kopinity</dt><dd>Coming soon</dd></div>
-        <div><dt>Brew Maverick</dt><dd>3-hour workshop · Only $10</dd></div>
         <div><dt>Trainer</dt><dd>Moses Wong (SCA Practitioner)</dd></div>
       </dl>
       <template data-cu-tpl="kopinity.hub.facts">
@@ -266,10 +268,11 @@
       <div class="ft__meta">
         <a href="/">Home</a>
         <a href="/kopinity">Kopinity</a>
-        <a href="/kopinity/support">Support</a>
         <a href="/kopinity/about">About</a>
         <a href="/kopinity/learn">Learn</a>
+        <a href="/kopinity/support">Support</a>
         <a href="/kopinity/trainer">Trainer</a>
+        <a href="/kopinity/cb2">CB2 Training</a>
       </div>
     </div>
     <div class="ft__tag">
