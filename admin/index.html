@@ -426,6 +426,38 @@ const SCHEMA = [
     { k:'session2Label', l:'Session 2 label (optional)', hint:'Leave blank if only one session' },
     { k:'session2Time', l:'Session 2 time (optional)', hint:'e.g. 2:00 PM – 5:00 PM' },
     { k:'status', l:'Status note', hint:'e.g. Save the date · Sign-up details coming soon' }
+  ]},
+  { key:'kopinity.firstPour', label:'Before Your First Pour (/kopinity/first-pour)', badge:'hidden pre-class page', fields:[
+    { k:'eyebrow', l:'Small label' },
+    { k:'titleEn', l:'Page title — English' },
+    { k:'titleZh', l:'Page title — Mandarin (华语)' },
+    { k:'hookEn', l:'Opening hook — English' },
+    { k:'hookZh', l:'Opening hook — Mandarin (华语)' },
+    { k:'introEn', l:'Intro line — English', t:'area' },
+    { k:'introZh', l:'Intro line — Mandarin (华语)', t:'area' },
+    { k:'closingEn', l:'Closing copy — English', t:'area' },
+    { k:'closingZh', l:'Closing copy — Mandarin (华语)', t:'area' },
+    { k:'signoff', l:'Brand sign-off' }
+  ]},
+  { key:'kopinity.firstPour.en', label:'Before Your First Pour — English Playlist (4 videos)', badge:'fixed launch order', list:true, min:1, max:8,
+    itemLabel:'Video', titleFrom:'title', fields:[
+    { k:'title', l:'Friendly title' },
+    { k:'credit', l:'Original creator & source title' },
+    { k:'duration', l:'Verified duration', hint:'e.g. 5:05 (leave blank until verified)' },
+    { k:'platform', l:'Platform', hint:'e.g. YouTube' },
+    { k:'url', l:'Direct play URL' },
+    { k:'thumbnail', l:'Thumbnail image', t:'img' },
+    { k:'thumbnailAlt', l:'Thumbnail description', t:'area' }
+  ]},
+  { key:'kopinity.firstPour.zh', label:'Before Your First Pour — 华语 Playlist (4 videos)', badge:'spoken Mandarin only', list:true, min:1, max:8,
+    itemLabel:'Video', titleFrom:'title', fields:[
+    { k:'title', l:'Friendly title (中文)' },
+    { k:'credit', l:'Original creator & source title' },
+    { k:'duration', l:'Verified duration', hint:'e.g. 5:04 (leave blank until verified)' },
+    { k:'platform', l:'Platform', hint:'e.g. YouTube or Bilibili' },
+    { k:'url', l:'Direct play URL' },
+    { k:'thumbnail', l:'Thumbnail image', t:'img' },
+    { k:'thumbnailAlt', l:'Thumbnail description', t:'area' }
   ]}
 ];
 

@@ -3,5 +3,6 @@ Allow: /
 Disallow: /admin
 Disallow: /qa
 Disallow: /new
+Disallow: /kopinity/first-pour
 
 Sitemap: https://communityunlimited.sg/sitemap.xml

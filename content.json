@@ -339,6 +339,94 @@
           "status": "Save the date · Sign-up details coming soon"
         }
       ]
+    },
+    "firstPour": {
+      "eyebrow": "KOPINITY 咖聚啡凡 · CB1 / Brew Maverick",
+      "titleEn": "BEFORE YOUR FIRST POUR",
+      "titleZh": "冲煮第一杯咖啡之前",
+      "hookEn": "YOU KNOW YOUR KOPI. OR DO YOU?",
+      "hookZh": "天天喝咖啡，但您真的懂咖啡吗？",
+      "introEn": "Four fun videos to spark curiosity before your KOPINITY CB1 adventure. Viewing is completely optional — no homework, no exams, just curiosity.",
+      "introZh": "参加 KOPINITY CB1 之前，轻松观看四部有趣影片。观看纯属自愿——没有功课，没有考试，只有好奇心。",
+      "closingEn": "Watch one. Watch four. Or simply come curious. We'll take care of the rest.",
+      "closingZh": "看一部也好，四部也好。带着好奇心来，其他的交给我们。",
+      "signoff": "COME CURIOUS. LEAVE BREWING. • IT STARTS WITH A CUP.",
+      "en": [
+        {
+          "title": "Behind Every Cup",
+          "credit": "TED-Ed · The Life Cycle of a Cup of Coffee",
+          "duration": "5:05",
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=M0VWroX0gZA",
+          "thumbnail": "assets/first-pour/en-01.webp",
+          "thumbnailAlt": "Illustrated thumbnail for TED-Ed: The Life Cycle of a Cup of Coffee"
+        },
+        {
+          "title": "Meet Your Beans",
+          "credit": "Whole Latte Love · Arabica vs. Robusta",
+          "duration": "1:32",
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=eadHZdzeM5U",
+          "thumbnail": "assets/first-pour/en-02.webp",
+          "thumbnailAlt": "Thumbnail for Whole Latte Love: Arabica vs. Robusta"
+        },
+        {
+          "title": "Just Add Water? Not Quite.",
+          "credit": "Starbucks · Science of Coffee: Tasting Extraction",
+          "duration": "3:31",
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=SUeRHx1rdUY",
+          "thumbnail": "assets/first-pour/en-03.webp",
+          "thumbnailAlt": "Thumbnail for Starbucks: Science of Coffee — Tasting Extraction"
+        },
+        {
+          "title": "Smell. Sip. Savour.",
+          "credit": "Starbucks · Smell, Slurp, Savor",
+          "duration": "1:47",
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=4MoAfw9vjLY",
+          "thumbnail": "assets/first-pour/en-04.webp",
+          "thumbnailAlt": "Thumbnail for Starbucks: Smell, Slurp, Savor"
+        }
+      ],
+      "zh": [
+        {
+          "title": "认识两大咖啡豆种",
+          "credit": "樂玩精品咖啡 · 阿拉比卡与罗布斯塔",
+          "duration": "3:00",
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=Olj_VBMSTZ0",
+          "thumbnail": "assets/first-pour/zh-01.webp",
+          "thumbnailAlt": "樂玩精品咖啡：阿拉比卡与罗布斯塔视频封面"
+        },
+        {
+          "title": "咖啡豆的秘密",
+          "credit": "明谦咖啡学院 · 咖啡豆怎么选",
+          "duration": "5:04",
+          "platform": "Bilibili",
+          "url": "https://www.bilibili.com/video/BV167411m7of/",
+          "thumbnail": "assets/first-pour/zh-02.webp",
+          "thumbnailAlt": "明谦咖啡学院：咖啡豆怎么选视频封面"
+        },
+        {
+          "title": "走进咖啡庄园",
+          "credit": "明谦咖啡 · 水洗、日晒、蜜处理",
+          "duration": "5:32",
+          "platform": "Bilibili",
+          "url": "https://www.bilibili.com/video/BV1Ny4y1v7GC/",
+          "thumbnail": "assets/first-pour/zh-03.webp",
+          "thumbnailAlt": "明谦咖啡：水洗、日晒、蜜处理视频封面"
+        },
+        {
+          "title": "三口咖啡，三种发现",
+          "credit": "查老师的咖啡宇宙 · 如何三口判断一杯咖啡",
+          "duration": "",
+          "platform": "Bilibili",
+          "url": "https://www.bilibili.com/video/BV1KE1YBJEid/",
+          "thumbnail": "assets/first-pour/zh-04.webp",
+          "thumbnailAlt": "查老师的咖啡宇宙：如何三口判断一杯咖啡视频封面"
+        }
+      ]
     }
   }
 }
