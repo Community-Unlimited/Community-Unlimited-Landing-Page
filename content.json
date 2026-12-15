@@ -299,7 +299,7 @@
       "imageAlt": "Moses Wong, KOPINITY coffee trainer, smiling warmly in a tan barista apron",
       "storyEyebrow": "Meet the Trainer",
       "storyHeading": "About the Trainer",
-      "bio1": "Moses Wong is an educator, community builder and passionate coffee practitioner with Specialty Coffee Association (SCA) having passed Brewing and Barista Skills at the Professional level and Sensory Skills at the Intermediate level. Moses is currently undergoing certification as an AST (Accredited SCA Trainer).",
+      "bio1": "Moses Wong is an educator, community builder and passionate coffee practitioner with Specialty Coffee Association (SCA) having passed Brewing and Barista Skills at the Professional level and Sensory Skills at the Intermediate level. Moses is currently undergoing certification as an AST (Authorized SCA Trainer).",
       "bio2": "Combining the science of coffee, the art of brewing and the joy of discovery, he believes that coffee is more than a beverage — it is a powerful catalyst for human connection.",
       "bio3": "Through KOPINITY, he hopes to inspire everyday people to brew exceptionally, serve generously and build community, one cup at a time.",
       "motto": "One cup, Endless Connections",
@@ -310,7 +310,7 @@
         { "title": "Brewing", "level": "Professional Level (SCA)" },
         { "title": "Barista Skills", "level": "Professional Level (SCA)" },
         { "title": "Sensory Skills", "level": "Intermediate Level (SCA)" },
-        { "title": "Accredited SCA Trainer (AST)", "level": "Currently undergoing certification" }
+        { "title": "Authorized SCA Trainer (AST)", "level": "Currently undergoing certification" }
       ],
       "ctaHeading": "Ready to brew something extraordinary?",
       "ctaBody": "Experience the science of coffee and the joy of discovery in our 3-hour hands-on Brew Maverick workshop — no prior experience required."
